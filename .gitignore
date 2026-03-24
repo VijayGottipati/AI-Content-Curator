@@ -1,0 +1,26 @@
+# dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# env files with secrets
+.env
+backend/.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# data
+qdrant_storage/
+
+# build
+dist/
+build/
+*.egg-info/
